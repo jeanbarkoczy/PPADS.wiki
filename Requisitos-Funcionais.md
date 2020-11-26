@@ -1,6 +1,6 @@
 ## Requisitos Funcionais
-| Tables        | Are           | Cool  |
+| ID        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| RF1    | right-aligned | $1600 |
+| RF2     | centered      |   $12 |
+| RF3 | are neat      |    $1 |
