@@ -1,1 +1,0 @@
-https://github.com/jeanbarkoczy/PPADS/blob/main/Diagrama%20de%20Sequencia%20Afiliacao%20Usuario.jpg
