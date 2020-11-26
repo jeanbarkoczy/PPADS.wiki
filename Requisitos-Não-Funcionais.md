@@ -3,9 +3,9 @@
 ## Requisitos Funcionais
 | ID        | Descrição           |
 | ------------- |:-------------:|
-| RNF1    | O sistema deve ter capacidade para recuperar os p dados perdidos da última operação querealizou em caso de falha. 
-| RF2     | O sistema deve permitir o cadastramento de novos clientes     |
-| RF3 | O sistema deve permitir o cadastramento de novos prestadores, solicitando os serviços que eles realizam |
+| RNF1    | O sistema deve ter capacidade para recuperar os dados perdidos da última operação que realizou em caso de falha. 
+| RF2     | O sistema deve fornecer facilidades para a realização de backups dos arquivos do sistema     |
+| RF3 | O sistema deve possuir senhas de acesso e identificação para diferentes tipos de usuários administrador do sistema  |
 | RF4 | O sistema deve ter uma tela que apresente os serviços que estão disponíveis para contratação |
 | RF5 | O sistema deve permitir que os prestadores possam visualizar os seus orçamentos ativos e encerrados |
 | RF6 | O contratante deve visualizar quais serviços estão disponíveis para contratação |
