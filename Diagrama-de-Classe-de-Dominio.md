@@ -1,0 +1,1 @@
+![](https://github.com/jeanbarkoczy/PPADS/blob/main/Diagrama%20de%20Classe%20de%20Dominio%20PPADS.png)
