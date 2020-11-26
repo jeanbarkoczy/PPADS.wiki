@@ -6,10 +6,9 @@
 | RF3 | O sistema deve permitir o cadastramento de novos prestadores, solicitando os serviços que eles realizam |
 | RF4 | O sistema deve ter uma tela que apresente os serviços que estão disponíveis para contratação |
 | RF5 | O sistema deve permitir que os prestadores possam visualizar os seus orçamentos ativos e encerrados |
-| RF6 | O contratante deve visualizar quais serviços estão disponíveis para contratação, que deve ser encaminhada para 3 profissionais cadastrados, respeitando a data, horário e proximidade
-geográfica do contratante 
-| RF7 |
-| RF8 |
-| RF9 |
-| RF10 |
-| RF11 |
+| RF6 | O contratante deve visualizar quais serviços estão disponíveis para contratação |
+| RF7 | O sistema deve apresentar um relatório dos serviços prestados de acordo com intervalo de tempo escolhido pelo prestador |
+| RF8 | Após a finalização do serviço o contratante poderá avaliar em estrelas o serviço e o prestador |
+| RF9 | O prestador deve realizar o orçamento conforme solicitação enviada pelo contratante |
+| RF10 | O sistema deve permitir o login de contratantes e prestadores na plataforma |
+| RF11 | Após receber o orçamento, o cliente poderá aceitar ou recusar a oferta |
