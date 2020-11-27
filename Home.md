@@ -8,6 +8,8 @@ O serviço está hospedado na AWS via ec2 com um linux debian no endereço: http
 
 Para inclusão de novos serviços é necessário a aprovação de usuário Admin
 
+Mude o site para Português Brasileiro para uma melhor navegação
+
 ## Participantes
 * Jean Fellipe Barkoczy
 * Rodrigo Faleiros Domiciano
