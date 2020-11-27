@@ -1,6 +1,5 @@
 ## Requisitos Não Funcionais
 
-## Requisitos Funcionais
 | ID        | Descrição           |
 | ------------- |:-------------:|
 | RNF1    | O sistema deve ter capacidade para recuperar os dados perdidos da última operação que realizou em caso de falha. 
